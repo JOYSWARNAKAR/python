@@ -47,6 +47,12 @@ print(f"Strong brew: {strong_brew}")
 
 #  bytearray -> In Python, a bytearray is a mutable sequence of integers in the range 0 <= x < 256.
 
+order_tea = bytearray(b"MASALA TEA, LEMON TEA")
+print(f"Order Tea: {order_tea}")  
+
+# Order Tea: bytearray(b'MASALA TEA, LEMON TEA')
+# bytearray() treats its arguments as source and encoding, not as two pieces of content. Its form is bytearray(string, encoding). 
+
 raw_spice_data = bytearray(b"cardamon")
 raw_spice_data= raw_spice_data.replace(b"card", b"cinn")
 print(f"Raw spice data: {raw_spice_data}")
